@@ -1,0 +1,8 @@
+spring:
+  r2dbc:
+    url: r2dbc:pool:mariadb://localhost:3306/tienda_pantalones_db
+    username: root
+    password: ""   # o 'root' si la pusiste
+server:
+  port: 8080
+
